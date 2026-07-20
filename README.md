@@ -12,10 +12,7 @@ This is a solution to the [Blog preview card challenge on Frontend Mentor](https
   - [Built with](#built-with)
   - [What I learned](#what-i-learned)
   - [Continued development](#continued-development)
-  - [Useful resources](#useful-resources)
   - [AI Collaboration](#ai-collaboration)
-- [Author](#author)
-- [Acknowledgments](#acknowledgments)
 
 ## Overview
 
@@ -38,8 +35,7 @@ Active state:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Live Site URL: https://songsofia839-oss.github.io/blog-review-card/
 
 ## My process
 
@@ -52,32 +48,40 @@ Active state:
 
 ### What I learned
 
-Use this section to recap over some of your major learnings while working through this project. Writing these out and providing code samples of areas you want to highlight is a great way to reinforce your own knowledge.
-
-To see how you can add code snippets, see below:
-
-```html
-<h1>Some HTML code I'm proud of</h1>
-```
+- Create interactive features with links, like hiding the default underline, and making a smooth transition when hovering
 ```css
-.proud-of-this-css {
-  color: papayawhip;
+.title a {
+    text-decoration: none;
+    color: hsl(0, 0%, 7%);
+    transition: color 0.2s ease; /*smooth transition*/
+}
+.title a:hover {
+    color: hsl(47, 88%, 63%);
+    cursor: pointer;
 }
 ```
-```js
-const proudOfThisFunc = () => {
-  console.log('🎉')
+
+- Use inline-block to wrap the content with respect to padding, width, and height
+```css
+.special {
+    display: inline-block;
+    background-color: hsl(47, 88%, 63%);
+    padding: 6px 12px;
+    border-radius: 4px;
 }
+```
+
+- Adding box-shadow to only the bottom and right side of the box
+```css
+box-shadow: 8px 8px 0 black; /*move down & right 8px*/
 ```
 
 ### Continued development
 
-Use this section to outline areas that you want to continue focusing on in future projects. These could be concepts you're still not completely comfortable with or techniques you found useful that you want to refine and perfect.
+- continue to explore the pattern and relations of padding, border, and margin.
+- ways to import and apply fonts
+- interactive functions in CSS
 
 ### AI Collaboration
 
-Describe how you used AI tools (if any) during this project. This helps demonstrate your ability to work effectively with AI assistants.
-
-- What tools did you use (e.g., ChatGPT, Claude, GitHub Copilot)?
-- How did you use them (e.g., debugging, generating boilerplate, brainstorming solutions)?
-- What worked well? What didn't?
+I've used ChatGPT most of the time when I encounter an unmanageable problem or issue, and when I need to use special functions like creating an interactive feature. 
